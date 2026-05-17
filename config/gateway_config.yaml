@@ -1,0 +1,29 @@
+thresholds:
+  rule_block: 0.7
+  semantic_block: 0.80
+  final_risk_block: 0.7
+  final_risk_mask: 0.2
+  pii_weight: 0.2
+  secret_weight: 0.3
+
+languages:
+  supported:
+    - en
+    - ur
+    - ko
+
+pii_entities:
+  - PHONE_NUMBER
+  - EMAIL_ADDRESS
+  - PERSON
+  - INTERNAL_ID
+  - CNIC
+  - STUDENT_ID
+  - API_KEY
+
+logging:
+  enabled: true
+  log_file: "results/audit_log.jsonl"
+
+model:
+  semantic_model: "tfidf_logreg"

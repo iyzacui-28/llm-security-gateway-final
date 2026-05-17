@@ -1,0 +1,11 @@
+{
+  "total": 150,
+  "correct": 111,
+  "accuracy": 0.74,
+  "precision": 0.8057,
+  "recall": 0.74,
+  "f1_score": 0.7373,
+  "avg_latency_ms": 263.43,
+  "median_latency_ms": 23.12,
+  "p95_latency_ms": 1094.65
+}
